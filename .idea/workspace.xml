@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="265b6033-31ab-438a-b236-9d2b8df3243e" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/jpa/src/main/java/com/example/demo/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/jpa/src/main/java/com/example/demo/StudentRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/jpa/src/main/java/com/example/demo/Application.java" beforeDir="false" afterPath="$PROJECT_DIR$/jpa/src/main/java/com/example/demo/Application.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/jpa/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/jpa/src/main/resources/application.properties" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+        <option value="Interface" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/jpa" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/src/main/resources/application.properties" root0="SKIP_INSPECTION" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.967991842334285E-129" />
+      <entry key="S2" value="6.660484523032019E-33" />
+      <entry key="S5" value="1.3471077336204315E-13" />
+      <entry key="S10" value="3.6702966278223775E-7" />
+      <entry key="S30" value="0.00715979604577842" />
+      <entry key="S60" value="0.08468157411959089" />
+      <entry key="M2" value="0.3003251452339875" />
+      <entry key="M5" value="1.1361814119092921" />
+      <entry key="M10" value="3.818845036061315" />
+      <entry key="M15" value="6.4793642429466125" />
+      <entry key="M30" value="11.4832292398955" />
+      <entry key="H1" value="15.478574623172811" />
+      <entry key="H2" value="18.015849086591704" />
+      <entry key="H4" value="19.447361077369155" />
+      <entry key="D1" value="20.732383302777126" />
+      <entry key="W1" value="20.961546599284873" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0000000049113495" />
+      <entry key="S60" value="1.0000700810216931" />
+      <entry key="M2" value="1.00837144083734" />
+      <entry key="M5" value="1.1476114631080523" />
+      <entry key="M10" value="1.384202372595553" />
+      <entry key="M15" value="1.5284939600754024" />
+      <entry key="M30" value="1.7269759006152832" />
+      <entry key="H1" value="1.8526288176078047" />
+      <entry key="H2" value="1.9233790216416033" />
+      <entry key="H4" value="1.9609261270470293" />
+      <entry key="D1" value="1.9933790583500302" />
+      <entry key="W1" value="1.999051456250272" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.3635360598057752E-9" />
+      <entry key="MS500" value="0.016862941195381672" />
+      <entry key="S2" value="0.36035730589542375" />
+      <entry key="S5" value="0.6648035540909908" />
+      <entry key="S10" value="0.8153552289287057" />
+      <entry key="S30" value="0.941366159156622" />
+      <entry key="S60" value="1.051221544493958" />
+      <entry key="M2" value="1.2914928564789645" />
+      <entry key="M5" value="2.274380310017214" />
+      <entry key="M10" value="5.193845653176553" />
+      <entry key="M15" value="7.998867450151016" />
+      <entry key="M30" value="13.203086342031863" />
+      <entry key="H1" value="17.32661224162154" />
+      <entry key="H2" value="19.936607153762473" />
+      <entry key="H4" value="21.406885251532792" />
+      <entry key="D1" value="22.72551504384738" />
+      <entry key="W1" value="22.960562376889474" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NTADn3wf3RBRuWrCYh3irHhYz7" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.Application.executor": "Coverage",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "P:/js/spring_learn_projects",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "reference.settingsdialog.IDE.editor.colors.com.intellij.openapi.options.colors.pages.DefaultLanguageColorsPage",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "postgresql"
+    ]
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="spring_learn_projects" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="spring_learn_projects" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Application" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="demo" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.demo.Application" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.33813.136" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.33813.136" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="265b6033-31ab-438a-b236-9d2b8df3243e" name="Changes" comment="" />
+      <created>1797260567306</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797260567306</updated>
+      <workItem from="1798211496671" duration="4814000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/spring_learn_projects$Application.ic" NAME="Application Coverage Results" MODIFIED="1798217179474" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true" />
+  </component>
+</project>
